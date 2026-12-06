@@ -1,0 +1,113 @@
+.chapter-explorer {
+  margin-top: 35px;
+  color: #f1f5f9;
+}
+
+.chapter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.chapter-header h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.chapter-header p {
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.chapter-header span {
+  color: #54d6c5;
+  background: #12312f;
+  padding: 9px 14px;
+  border-radius: 20px;
+}
+
+.chapter-search {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  color: white;
+  background: #111c2c;
+  border: 1px solid #26384c;
+  border-radius: 10px;
+  outline: none;
+}
+
+.chapter-search:focus {
+  border-color: #54d6c5;
+}
+
+.chapter-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.chapter-categories button {
+  padding: 9px 14px;
+  background: #172437;
+  color: #cbd5e1;
+  border: 1px solid #26384c;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.chapter-categories button.active {
+  background: #54d6c5;
+  color: #07131b;
+}
+
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.chapter-card {
+  padding: 22px;
+  background: #111c2c;
+  border: 1px solid #26384c;
+  border-radius: 14px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.chapter-card:hover {
+  transform: translateY(-4px);
+  border-color: #54d6c5;
+}
+
+.chapter-category {
+  color: #54d6c5;
+  font-size: 12px;
+}
+
+.chapter-card h3 {
+  margin: 13px 0;
+  font-size: 17px;
+}
+
+.chapter-card p {
+  min-height: 40px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.chapter-card button {
+  margin-top: 12px;
+  padding: 10px 0;
+  color: #54d6c5;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.no-chapters {
+  color: #94a3b8;
+  padding: 30px 0;
+}

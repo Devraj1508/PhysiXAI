@@ -1,0 +1,144 @@
+
+.workspace {
+  min-height: 100vh;
+  padding: 30px;
+  background: #080d18;
+  color: #e8edf7;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.workspace-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.workspace-label {
+  color: #54d6c5;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.workspace-header h1 {
+  margin: 8px 0;
+}
+
+.simulation-button {
+  border: none;
+  border-radius: 8px;
+  background: #54d6c5;
+  padding: 13px 18px;
+  color: #08131a;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.workspace-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 20px;
+}
+
+.scene-panel,
+.physics-panel {
+  background: #101827;
+  border: 1px solid #202d42;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.scene-toolbar {
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #202d42;
+  color: #a8b7ca;
+  font-size: 13px;
+}
+
+.scene-status {
+  color: #54d6c5;
+}
+
+.physics-canvas {
+  height: 600px;
+  width: 100%;
+}
+
+.physics-panel {
+  padding: 22px;
+}
+
+.physics-panel h2 {
+  font-size: 19px;
+  margin-top: 0;
+}
+
+.physics-panel label {
+  display: block;
+  margin-top: 25px;
+  color: #91a2b9;
+  font-size: 13px;
+}
+
+.physics-panel select {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  color: white;
+  background: #182438;
+  border: 1px solid #2b3b52;
+}
+
+.physics-note {
+  margin-top: 35px;
+  padding: 15px;
+  background: #152638;
+  border-radius: 8px;
+  color: #9fb1c8;
+  line-height: 1.6;
+  font-size: 13px;
+}
+
+@media (max-width: 850px) {
+  .workspace-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .physics-canvas {
+    height: 450px;
+  }
+}
+
+@media (max-width: 550px) {
+  .workspace {
+    padding: 15px;
+  }
+
+  .workspace-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.simulation-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.reset-button {
+  border: 1px solid #2b3b52;
+  border-radius: 8px;
+  background: #182438;
+  color: #e8edf7;
+  padding: 13px 18px;
+  cursor: pointer;
+}
+
+.reset-button:hover {
+  border-color: #54d6c5;
+}
+
